@@ -1,0 +1,74 @@
+{
+  "city": "北京",
+  "date_range": "2023-10-01 to 2023-10-30",
+  "events": [
+    {
+      "name": "周杰伦嘉年华世界巡回演唱会",
+      "date": "2023-10-15",
+      "time": "19:30",
+      "venue": "国家体育场(鸟巢)",
+      "category": "音乐",
+      "price_range": "580-2580",
+      "hot_level": 5,
+      "tags": ["华语", "经典", "流行"]
+    },
+    {
+      "name": "开心麻花《贼想得到你》",
+      "date": "2023-10-20",
+      "time": "14:00/19:30",
+      "venue": "北京展览馆剧场",
+      "category": "话剧",
+      "price_range": "180-680",
+      "hot_level": 4,
+      "tags": ["喜剧", "爆笑", "经典"]
+    },
+    {
+      "name": "国家大剧院秋季音乐会",
+      "date": "2023-10-25",
+      "time": "19:30",
+      "venue": "国家大剧院音乐厅",
+      "category": "古典",
+      "price_range": "280-1280",
+      "hot_level": 3,
+      "tags": ["交响乐", "大师", "高雅"]
+    },
+    {
+      "name": "林俊杰《圣所》世界巡回演唱会",
+      "date": "2023-10-10",
+      "time": "19:00",
+      "venue": "凯迪拉克中心",
+      "category": "音乐",
+      "price_range": "380-1680",
+      "hot_level": 5,
+      "tags": ["华语", "流行", "情歌"]
+    },
+    {
+      "name": "百老汇音乐剧《狮子王》",
+      "date": "2023-10-05/2023-10-28",
+      "time": "19:30",
+      "venue": "北京天桥艺术中心",
+      "category": "音乐剧",
+      "price_range": "280-1680",
+      "hot_level": 4,
+      "tags": ["音乐剧", "经典", "适合全家"]
+    },
+    {
+      "name": "德云社相声专场",
+      "date": "2023-10-12",
+      "time": "19:30",
+      "venue": "天桥剧场",
+      "category": "曲艺",
+      "price_range": "100-880",
+      "hot_level": 4,
+      "tags": ["相声", "传统", "幽默"]
+    }
+  ],
+  "user_preferences": {
+    "music_types": ["摇滚", "电子", "流行"],
+    "budget": "1000",
+    "attendance": "2",
+    "preferred_venues": ["国家大剧院", "凯迪拉克中心"],
+    "avoid_categories": ["古典"],
+    "special_requirements": ["适合拍照", "交通便利"]
+  }
+}

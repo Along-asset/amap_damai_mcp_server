@@ -1,0 +1,7 @@
+为MCP Server定义一个工具 damai_tips
+输入应为代表城市名称的字符串，输出应为包含未来每天演出活动信息的字典
+字典格式参考 mcp_scaffold\data_format\damai_events.json
+工具的执行过程：
+1、调用MCP服务 'damai-sse/damai_text_search' 根据输入的城市获取活动信息
+2、将上述步骤中获取的信息输入到阿里云百炼提供的大模型文本生成接口
+提示词请参考 mcp_scaffold\prompt\damai_events_prompt.py，模型选择'qwen3-32b'
